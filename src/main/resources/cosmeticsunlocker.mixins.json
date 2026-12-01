@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "cosmeticsunlocker.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CosmeticCatalogAccessor",
+		"CosmeticCatalogMixin",
+		"CosmeticSyncMixin",
+		"CustomColorsMixin",
+		"DevBundlesMixin",
+		"MinecraftMixin",
+		"WardrobePreviewKtMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
